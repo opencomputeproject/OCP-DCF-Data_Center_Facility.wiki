@@ -124,47 +124,16 @@ Intel - OCP ONP Bare Metal Spec 1.0
 
 ## Open Rack
 
-\|-
-\|[Facebook V2 Implementation of Open Rack](http://files.opencompute.org/oc/public.php?service=files&t=261638ba9ffef41f7929b897a6bb95ab)
-\|0.91
-\|Apr-15
-\|Facebook
-\|-
-\|[Open Rack V2 277V AC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=2ef6ba9f07cb560b1860f13fbad36fea)
-\|1.0
-\|Feb-15
-\|Facebook
-\|-
-\|[Open Rack V2 DC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=b5b198f7f4b3517ebeb91a2541f42a42)
-\|1.0
-\|Feb-15
-\|Facebook
-\|-
-\|Open Rack V2 Battery Backup Module 3600W Specification
-\|1.0
-\|Feb-15
-\|Facebook
-\|-
-\|[Open Rack V2 EU 230V AC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=ac50bcf6b5c2a673b34659ac2a8db2c9)
-\|1.0
-\|Feb-15
-\|Facebook
-\|-
-\|[Facebook Open Rack V2 Power Shelf Specification](http://files.opencompute.org/oc/public.php?service=files&t=fd0852a3f7f16ae1ed6a7e2e1f21bcac)
-\|1.0
-\|Feb-15
-\|Facebook
-\|-
-\|[Facebook Open Rack V2 Cubby Sub-Chassis Specification](http://files.opencompute.org/oc/public.php?service=files&t=de8e4ae784e7afaf596b695dac3daa7e)
-\|0.4
-\|Feb-15
-\|Facebook
-\|-
-\|[Open Rack Standard](http://files.opencompute.org/oc/public.php?service=files&t=78595a633a8ddbdf57d41b3cc24a0803)
-\|1.2
-\|Feb-15
-\|Open Rack Project
-\|}
+| Title                                                                                                                                                | Version | Date        | Contributor       |                                                                                                      |
+|------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------------|-------------------|
+| [Facebook V2 Implementation of Open Rack](http://files.opencompute.org/oc/public.php?service=files&t=261638ba9ffef41f7929b897a6bb95ab)               | 0.91    | Apr-15      | Facebook          |
+| [Open Rack V2 277V AC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=2ef6ba9f07cb560b1860f13fbad36fea)                | 1.0     | Feb-15      | Facebook          |
+| [Open Rack V2 DC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=b5b198f7f4b3517ebeb91a2541f42a42)                     | 1.0     | Feb-15      | Facebook          |
+| Open Rack V2 Battery Backup Module 3600W Specification                                                                                               | 1.0     | Feb-15      | Facebook          |
+| [Open Rack V2 EU 230V AC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=ac50bcf6b5c2a673b34659ac2a8db2c9)             | 1.0     | Feb-15      | Facebook          |
+| [Facebook Open Rack V2 Power Shelf Specification](http://files.opencompute.org/oc/public.php?service=files&t=fd0852a3f7f16ae1ed6a7e2e1f21bcac)       | 1.0     | Feb-15      | Facebook          |
+| [Facebook Open Rack V2 Cubby Sub-Chassis Specification](http://files.opencompute.org/oc/public.php?service=files&t=de8e4ae784e7afaf596b695dac3daa7e) | 0.4     | Feb-15      | Facebook          |
+| [Open Rack Standard](http://files.opencompute.org/oc/public.php?service=files&t=78595a633a8ddbdf57d41b3cc24a0803)                                    | 1.2     | Feb-15      | Open Rack Project |
 
 ## Server
 
@@ -344,7 +313,7 @@ This section includes the SoC cards and applicable platforms.
 | [Micro-Server Card](http://files.opencompute.org/oc/public.php?service=files&t=ad44fa3d5b3361fc74bb3cec932979b4) | v1.0    | Feb 6, 2015  | Facebook      | OWFa 1.0 |                                                                           |
 | [Applied Micro](http://files.opencompute.org/oc/public.php?service=files&t=e7c2ee3aae86d7f35fc6721b9b372b0b)     | v0.3    | Jan 16, 2013 | Applied Micro | TBD      | This specification is not the Micro Server and is not of release quality. |
 
--   Open Rack compatible server design
+* Open Rack compatible server design
 
 Following specifications listed are contributed by Facebook, which include server motherboard and chassis compatible to Open Rack and Freedom Triplet.
 
@@ -454,7 +423,7 @@ Use 7-zip tool to unzip the CAD models</p></td>
 </tbody>
 </table>
 
--   Peripherals
+### Peripherals
 
 <table>
 <thead>
@@ -506,7 +475,7 @@ Use 7-zip tool to unzip the CAD models</p></td>
 </tbody>
 </table>
 
--   Other EIA-310D Compatible Specifications
+* Other EIA-310D Compatible Specifications
 
 | Specification                                                                                                                                                       | Version | Submit Date  | Contributor | Notes               |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|--------------|-------------|---------------------|
@@ -516,16 +485,14 @@ Use 7-zip tool to unzip the CAD models</p></td>
 |                                                                                                                                                                     |         |              |             |                     |
 
 ### Storage
-
--   Presentations, Specs and Designs
+* Presentations, Specs and Designs
 
 Chair: [Asghar Riahi](mailto:asghar.riahi@seagate.com), Seagate
 
 Links to the current Specs and Designs that have been contributed to OCP.
 
 A template specification is located [here](http://files.opencompute.org/oc/public.php?service=files&t=b1a003079fb0b1613949b0108f259e8a) with example chapters and tables. Be sure to ensure that you've got the correct license in place according to your company's submission policies.
-
--   Storage Presentations
+* Storage Presentations
 
 | Title                                                                                                                                                                                                                                                    | Speaker                                    | Date             | Contributor                          | OCP Candidate (Yes/No) |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|------------------|--------------------------------------|------------------------|
@@ -568,40 +535,40 @@ A template specification is located [here](http://files.opencompute.org/oc/publi
 | [Optimal Methods for Handling Our Precious Data](http://files.opencompute.org/oc/public.php?service=files&t=94983d8340ed475e9e7f27d9884affba)                                                                                                            | Amit Chattopadhyay                         | March 11, 2015   | WD                                   | No                     |
 |                                                                                                                                                                                                                                                          |                                            |                  |                                      |                        |
 
--   Storage Committee Review
+#### Storage Committee Review
 
 This section contains all the documents currently under review by the Storage Committee.
 
-| Specification                                                                                                                                             | Version | Submit Date      | Contributor | Notes                                |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------|------------------|-------------|--------------------------------------|
-| [Seagate Nytro™ XP6209 Application Acceleration Card](http://files.opencompute.org/oc/public.php?service=files&t=70cade8777bee41f57ffc3a1af72fe69)        | v2      | Jan 24, 2014     | Seagate     | Currently under the community review |
-| [LSI Open Vault Storage Hardware V0.85 OR-draco-bueana-0.85](http://files.opencompute.org/oc/public.php?service=files&t=e6e5dbbdb706685960dddd7e4b56473d) | v0.85   | Jan 24, 2014     | Avago       | Currently under the community review |
-| [OCP C&I Storage Certification Specification and Test Plan](http://files.opencompute.org/oc/public.php?service=files&t=35d787b63af6b5f2c9da9a0e0faebcd3)  | v0.14   | November 5, 2014 | OCP C&I     | Currently under the community review |
-| [Honey Badger Electrical Files](http://files.opencompute.org/oc/public.php?service=files&t=a4b50a9f6f166d21b9f4e032deb6b65d)                              | \-      | March 5, 2015    | Wiwynn      | Currently under the community review |
-| [Honey Badger Mechanical Files](http://files.opencompute.org/oc/public.php?service=files&t=a813f120d5e7e512000bb5deff4b0ed9)                              | \-      | March 5, 2015    | Wiwynn      | Currently under the community review |
+| Specification                                                                                                                                                | Version | Submit Date   | Contributor | Notes                                |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------|-------------|--------------------------------------|
+| [Seagate Nytro™ XP6209 Application Acceleration Card](http://files.opencompute.org/oc/public.php?service=files&t=70cade8777bee41f57ffc3a1af72fe69)           | v2      | Jan 24, 2014  | Seagate     | Currently under the community review |
+| [LSI Open Vault Storage Hardware V0.85 OR-draco-bueana-0.85](http://files.opencompute.org/oc/public.php?service=files&t=e6e5dbbdb706685960dddd7e4b56473d)    | v0.85   | Jan 24, 2014  | Avago       | Currently under the community review |
+| [OCP C&I Storage Certification Specification and Test Plan](http://files.opencompute.org/oc/public.php?service=files&t=35d787b63af6b5f2c9da9a0e0faebcd3)     | v0.14   | Nov 5, 2014   | OCP C&I     | Currently under the community review |
+| [Honey Badger Electrical Files](http://files.opencompute.org/oc/public.php?service=files&t=a4b50a9f6f166d21b9f4e032deb6b65d)                                 | \-      | Mar 5, 2015   | Wiwynn      | Currently under the community review |
+| [Honey Badger Mechanical Files](http://files.opencompute.org/oc/public.php?service=files&t=a813f120d5e7e512000bb5deff4b0ed9)                                 | \-      | Mar 5, 2015   | Wiwynn      | Currently under the community review |
 
--   IC Review
+### IC Review
 
 This section contains all the document currently approved by the Storage committee and sent to Incubation Committee for their review.
 
-| Specification                                                                                                                                              | Version | Submit Date   | Contributor | Notes                         |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------|-------------|-------------------------------|
-| [Open_Compute_Project_Honey_Badger_Specification_v0.8_for_IC](http://files.opencompute.org/oc/public.php?service=files&t=5dc72e32ba081baf0a8a99b46183888c) | v0.8    | Jan. 8, 2015  | Facebook    | Currently under the IC review |
-|                                                                                                                                                            |         |               |             |                               |
-| [Open_Compute_Project_Panther+\_Specification_v0.8_for_IC](http://files.opencompute.org/oc/public.php?service=files&t=673076c4f2582a5c13825295709c5b07)    | v0.8    | Jan. 8, 2015  | Facebook    | Currently under the IC review |
-| [Honeybadger_userver_pvt_sch_v03_20150120_OCP](http://files.opencompute.org/oc/public.php?service=files&t=2323efc122194a4582b88a4608498edb)                | v1B     | Jan. 20, 2015 | Wiwynn      | Currently under the IC review |
-| [HONEYBADGER_BASEBOARD_LSI_PVT_SCH_V01_20141117_OCP](http://files.opencompute.org/oc/public.php?service=files&t=601038a4e4233a419075a2c55379e640)          | v1B     | Jan. 20, 2015 | Wiwynn      | Currently under the IC review |
-| [MF1_V03-001_2015_01_22_2030](http://files.opencompute.org/oc/public.php?service=files&t=6141d850e687bb263d4926a1cf461272)                                 | v0.51   | Jan. 22, 2015 | Quanta      | Currently under the IC review |
-| [Requirements agreed with ODMs](http://files.opencompute.org/oc/public.php?service=files&t=90d8e7d81f7a82ca5cc79fe233750e4c)                               | N/A     | Jan. 20, 2015 | Facebook    | Currently under the IC review |
+| Specification                                                                                                                                                | Version | Submit Date   | Contributor        | Notes                         |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------|--------------------|-------------------------------|
+| [Open_Compute_Project_Honey_Badger_Specification_v0.8_for_IC](http://files.opencompute.org/oc/public.php?service=files&t=5dc72e32ba081baf0a8a99b46183888c)   | v0.8    | Jan. 8, 2015  | Facebook           | Currently under the IC review |
+|                                                                                                                                                              |         |               |                    |                               |
+| [Open_Compute_Project_Panther+\_Specification_v0.8_for_IC](http://files.opencompute.org/oc/public.php?service=files&t=673076c4f2582a5c13825295709c5b07)      | v0.8    | Jan. 8, 2015  | Facebook           | Currently under the IC review |
+| [Honeybadger_userver_pvt_sch_v03_20150120_OCP](http://files.opencompute.org/oc/public.php?service=files&t=2323efc122194a4582b88a4608498edb)                  | v1B     | Jan. 20, 2015 | Wiwynn             | Currently under the IC review |
+| [HONEYBADGER_BASEBOARD_LSI_PVT_SCH_V01_20141117_OCP](http://files.opencompute.org/oc/public.php?service=files&t=601038a4e4233a419075a2c55379e640)            | v1B     | Jan. 20, 2015 | Wiwynn             | Currently under the IC review |
+| [MF1_V03-001_2015_01_22_2030](http://files.opencompute.org/oc/public.php?service=files&t=6141d850e687bb263d4926a1cf461272)                                   | v0.51   | Jan. 22, 2015 | Quanta             | Currently under the IC review |
+| [Requirements agreed with ODMs](http://files.opencompute.org/oc/public.php?service=files&t=90d8e7d81f7a82ca5cc79fe233750e4c)                                 | N/A     | Jan. 20, 2015 | Facebook           | Currently under the IC review |
 
-Accepted Projects
+### Accepted Projects
 
-| Specification                                                                                                                                                | Version | Submit Date      | Contributor        | Notes               |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|------------------|--------------------|---------------------|
-| [Storage device with Ethernet Interface](http://files.opencompute.org/oc/public.php?service=files&t=3f4d2fedf373ae0b29a2b86f0255da1b)                        | v 4     | November 6, 2014 | Seagate Technology |                     |
-| [Single port T-Card for storage device with Ethernet interface](http://files.opencompute.org/oc/public.php?service=files&t=5d97db55d56a240527271a6ae5094cbb) | v 2     | August 21, 2014  | Seagate Technology |                     |
-| [Example of Open Storage Ethernet Device Implementation](http://files.opencompute.org/oc/public.php?service=files&t=9b396f68a4c2ca4e33d01fd6009cc367)        | v 3     | August 20, 2014  | Seagate Technology |                     |
-| [Single_Port_T-Card_files](http://files.opencompute.org/oc/public.php?service=files&t=ecbb012548799414f1ea0794476c50ff)                                      | v 1     | Jan 13, 2014     | Seagate Technology |                     |
-| [Decathlete Server Board Standard v1 (PDF)](http://files.opencompute.org/oc/public.php?service=files&t=6f093f48a77d948ea2a96b778f932c35)                     | v2.0    | May 31, 2013     | Intel              | Version Independent |
-| [Open Vault Storage Hardware V0.8 OR-draco-bueana-0.8 (PDF)](http://files.opencompute.org/oc/public.php?service=files&t=94978d74f940986f99e4282a424ad08f)    | v0.8    | April 16. 2014   | Facebook           |                     |
-| [Cold Storage Hardware v0.7 ST-draco-abraxas-0.7 (PDF)](http://files.opencompute.org/oc/public.php?service=files&t=fe369c02b049394b5d94b44e084aceb6)         | v0.7    | April 16. 2014   | Facebook           |                     |
+| Specification                                                                                                                                                | Version | Submit Date   | Contributor        | Notes                         |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------|--------------------|-------------------------------|
+| [Storage device with Ethernet Interface](http://files.opencompute.org/oc/public.php?service=files&t=3f4d2fedf373ae0b29a2b86f0255da1b)                        | v 4     | Nov 6, 2014   | Seagate Technology |                               |
+| [Single port T-Card for storage device with Ethernet interface](http://files.opencompute.org/oc/public.php?service=files&t=5d97db55d56a240527271a6ae5094cbb) | v 2     | Aug 21, 2014  | Seagate Technology |                               |
+| [Example of Open Storage Ethernet Device Implementation](http://files.opencompute.org/oc/public.php?service=files&t=9b396f68a4c2ca4e33d01fd6009cc367)        | v 3     | Aug 20, 2014  | Seagate Technology |                               |
+| [Single_Port_T-Card_files](http://files.opencompute.org/oc/public.php?service=files&t=ecbb012548799414f1ea0794476c50ff)                                      | v 1     | Jan 13, 2014  | Seagate Technology |                               |
+| [Decathlete Server Board Standard v1 (PDF)](http://files.opencompute.org/oc/public.php?service=files&t=6f093f48a77d948ea2a96b778f932c35)                     | v2.0    | May 31, 2013  | Intel              | Version Independent           |
+| [Open Vault Storage Hardware V0.8 OR-draco-bueana-0.8 (PDF)](http://files.opencompute.org/oc/public.php?service=files&t=94978d74f940986f99e4282a424ad08f)    | v0.8    | Apr 16, 2014  | Facebook           |                               |
+| [Cold Storage Hardware v0.7 ST-draco-abraxas-0.7 (PDF)](http://files.opencompute.org/oc/public.php?service=files&t=fe369c02b049394b5d94b44e084aceb6)         | v0.7    | Apr 16, 2014  | Facebook           |                               |
