@@ -168,7 +168,7 @@ Dial by your location
 * [Data Center Facility Project Google Drive Folder](https://drive.google.com/drive/folders/1UH7qoQCIoLgivzqvCDeRudtD9xKtm4hi?usp=sharing)
 
 ### Current Specs
-* [Specs and Designs Page](http://www.opencompute.org/wiki/Data_Center/SpecsAndDesigns)
+* [Specs and Designs Page](https://github.com/opencomputeproject/OCP-DCF-Data_Center_Facility/wiki/Specs-and-Designs)
 * [Data Center Facility Contribution Database](https://www.opencompute.org/contributions?refinementList%5Bproject%5D%5B0%5D=Data%20Center%20Facility&page=1&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse)
 
 ## Information Documents
