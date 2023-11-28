@@ -14,7 +14,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 * [Madhusudan Iyengar](mailto:madhusudan.iyengar@ocproject.net) (Google)
 
 ## Sub-Projects
-* [Advanced Cooling Facility Wiki](https://www.opencompute.org/wiki/Data_Center_Facility/ACF-Advanced_Cooling_Facility)
+* [Advanced Cooling Facility Wiki](https://github.com/opencomputeproject/OCP-CE-ACF-Advanced_Cooling_Facilities/wiki)
 * [Heat Reuse Wiki](https://www.opencompute.org/wiki/Data_Center_Facility/Heat_Reuse)
 * [Modular Data Center Wiki](http://www.opencompute.org/wiki/Data_Center_Facility/MDC)
 * [OCP Ready Facility Recognition Program Wiki](https://www.opencompute.org/wiki/Data_Center_Facility/OCP_Ready)
