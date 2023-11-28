@@ -22,7 +22,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 ## Documents
 * [Charter](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf)
-* OCP Presentation Template - please contact [Michael Schill](mailto:michael@opencompute.org) or [Archna Haylock](mailto:archna@opencompute.org) for a copy
+* OCP Presentation Template - please contact [Michael Schill](mailto:michael@opencompute.org) for a copy
 
 ## Get Involved
 * [DCF Mailing List](https://ocp-all.groups.io/g/OCP-DCF)
