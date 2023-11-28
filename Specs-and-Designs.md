@@ -124,7 +124,7 @@ Intel - OCP ONP Bare Metal Spec 1.0
 
 ## Open Rack
 
-| Title                                                                                                                                                | Version | Date        | Contributor       |                                                                                                      |
+| Title                                                                                                                                                | Version | Date        | Contributor       |
 |------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------------|-------------------|
 | [Facebook V2 Implementation of Open Rack](http://files.opencompute.org/oc/public.php?service=files&t=261638ba9ffef41f7929b897a6bb95ab)               | 0.91    | Apr-15      | Facebook          |
 | [Open Rack V2 277V AC PDU Specification](http://files.opencompute.org/oc/public.php?service=files&t=2ef6ba9f07cb560b1860f13fbad36fea)                | 1.0     | Feb-15      | Facebook          |
