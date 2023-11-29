@@ -1,3 +1,5 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/e37b6587a3c999dc8154c7002d11208693fd1a98.png" width="125" alt="Data Center Facility project logo" />
+
 # Welcome to the OCP Data Center Facility Project WIKI!
   
 This Project is open to the public and we welcome all those who would like to be involved.
