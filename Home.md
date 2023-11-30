@@ -17,10 +17,9 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 ## Sub-Projects
 * [Advanced Cooling Facility Wiki](https://github.com/opencomputeproject/OCP-CE-ACF-Advanced_Cooling_Facilities/wiki)
-* [Heat Reuse Wiki](https://www.opencompute.org/wiki/Data_Center_Facility/Heat_Reuse)
 * [Modular Data Center Wiki](https://github.com/opencomputeproject/OCP-DCF-MDC-Modular_Data_Center/wiki)
 * [OCP Ready Facility Recognition Program Wiki](https://github.com/opencomputeproject/OCP-Ready-Facility-Recognition-Program/wiki)
-* [Operational Technology and Security (OTS) Wiki](https://www.opencompute.org/wiki/Data_Center_Facility/Operational_Technology_and_Security)
+* [Operational Technology and Security (OTS) Wiki](https://github.com/opencomputeproject/OCP-DCF-OTS-Operation_Technology_Security/wiki)
 
 ## Documents
 * [Charter](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf)
