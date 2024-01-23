@@ -12,8 +12,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 * [Justin Steadman](mailto:justin.steadman@ocproject.net) (Rackspace)
 
 ### Project Lead
-* [Bret Lehman](mailto:bret.lehman@ocproject.net) (PCX)
-* [Madhusudan Iyengar](mailto:madhusudan.iyengar@ocproject.net) (Google)
+* [Saket Karajgikar](mailto:saket.karajgikar@ocproject.net) (Meta)
 
 ## Sub-Projects
 * [Advanced Cooling Facility Wiki](https://github.com/opencomputeproject/OCP-CE-ACF-Advanced_Cooling_Facilities/wiki)
