@@ -51,6 +51,16 @@ Dial by your location
 * Find your local number: https://opencompute-org.zoom.us/u/kcxv0Fahwk
 
 ## Recordings from Past Calls
+* [Feb 20, 2024](https://www.youtube.com/watch?v=C2nK62me_Is)
+* [Feb 06, 2024](https://www.youtube.com/watch?v=Uf3Sm9epFzk)
+* [Jan 23, 2024](https://www.youtube.com/watch?v=AWGbySzlybw)
+* [Jan 17, 2024](https://www.youtube.com/watch?v=bxSHcJjBOiU)
+* [Jan 09, 2024](https://www.youtube.com/watch?v=CEv_ZDAsAmI)
+* [Dec 19, 2023](https://www.youtube.com/watch?v=NzqrWnnjyrg)
+* [Dec 12, 2023](https://www.youtube.com/watch?v=-tncCVDqsdA)
+* [Nov 28, 2023](https://www.youtube.com/watch?v=2mL-aYygPZ8)
+* [Nov 14, 2023](https://www.youtube.com/watch?v=-ev8U9JO7ew)
+* [Sep 20, 2023](https://www.youtube.com/watch?v=j9-_CbyHdrM)
 * [August 16, 2023](https://www.youtube.com/watch?v=4ReSQD5O6c8)
 * [July 26, 2023](https://www.youtube.com/watch?v=uoDpk2PMIxA)
 * [July 19, 2023](https://www.youtube.com/watch?v=pngyDaac1RI)
