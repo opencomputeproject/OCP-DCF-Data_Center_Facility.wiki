@@ -1,0 +1,160 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/e37b6587a3c999dc8154c7002d11208693fd1a98.png" width="125" alt="Data Center Facility project logo" />
+
+==Welcome==
+
+:Welcome to the OCP '''MDC (Modular Data Center)''' Subproject.
+
+:This Project is open to the public and we welcome all those who would like to be involved.
+
+:Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+===Project Leadership===
+
+==== Subproject Leads ====
+:- [mailto:karl.rabe@ocproject.net Karl Rabe] (colocation.green)
+:- [mailto:drobbins@rakworx.com Daniel Robbins] (Rakworx))
+
+=== Project Schedule ===
+
+* Oct 2021 - MDC Checklist Created
+* Jan 2022 - Draft of OCP Ready Guideline for MDC Created
+* Jun 2022 - OCP Ready Guideline Release
+
+==Documents==
+
+:- [https://docs.google.com/document/d/1-iKMA64juzChat9MdHpeyzd3P5lVTECe14Qln-UAhww/edit MDC Use Cases]
+:- [https://docs.google.com/document/d/13yupen4LNXIxrHpiq-8jarVIevAF4zZ8I8QXxih1-F8/edit Meeting Minutes]
+:- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf MDC Subproject Charter]
+:- [https://drive.google.com/drive/folders/1pgTNzv7hmi4qDe7HY91pP3H5TFnth-TO?usp=sharing MDC Subproject Folder]
+:- [https://drive.google.com/drive/u/0/folders/1PuMUQjGuGQwfStiZeAeZzTMKPqsrzgjX?ths=true MDC 3-D Drawings]
+:- [https://docs.google.com/document/d/1R_Z9tFKUiMJ1GIQBMvVqTnX3JwH60iU0efqz1M7qfws/edit MDC Design Contribution Guidelines]
+:- [https://drive.google.com/drive/folders/1IPAJT9zb5EEL_Su2VKAll_FNtps02mZ7 MDC Guidelines for Deploying Modular Data Center - Work Folder]
+:- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+
+== Approved Specifications ==
+:- [https://www.opencompute.org/contributions?query=swedish%20modules&page=1&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse&refinementList%5Btype%5D=&refinementList%5Bproject%5D%5B0%5D=Data%20Center%20Facility&refinementList%5Bcontributor%5D%5B0%5D=Swedish%20Modules&refinementList%5Bfamily%5D%5B0%5D=Data%20Center Swedish Modules Scaleable 300KW Modular Data Center Specification]
+:- [https://www.opencompute.org/contributions?refinementList%5Bproject%5D%5B0%5D=Data%20Center%20Facility&refinementList%5Bcontributor%5D%5B0%5D=Schneider&refinementList%5Bfamily%5D%5B0%5D=Data%20Center&page=1&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse Schneider Electric Standalone 90KW Modular Data Center Specification]
+:- [https://www.opencompute.org/documents/ocpmdc-standalone-300kw-lhp-mdc-specification-v1-0-4-pdf LHP 300KW Modular Data Center Specification]
+
+==Get Involved==
+
+:- [https://ocp-all.groups.io/g/OCP-MDC MDC Mailing List]
+:- [http://www.opencompute.org/projects/datacenter/ OCP DCF Website]
+:- [http://opencompute.org/projects/projects-calendar/ OCP Projects Calendar]
+
+==Regular Project Calls==
+
+:- '''Main Sub-Project Call Schedule:''' The first Wednesday of every month at 9:30 CDT (3:30 BST) except on DCF Project meeting dates
+:- [https://opencompute-org.zoom.us/j/83505237353?pwd=elhaRmd3elFSMlMyb2pCZ1VvVllhdz09 Call Link]
+::You can also dial in using your phone. 
+::+1 312 626 6799 US (Chicago)
+::+1 929 205 6099 US (New York)
+::+1 301 715 8592 US (Washington DC)
+::+1 253 215 8782 US (Tacoma)
+::+1 346 248 7799 US (Houston)
+::+1 669 900 6833 US (San Jose)
+::Meeting ID: 835 0523 7353
+::Passcode: 858088
+
+
+:- '''MDC OCP Ready™ Specification Spec Call Schedule:''' The third Tuesday of every month at 9:30 CDT
+:- [https://opencompute-org.zoom.us/j/83505237353?pwd=elhaRmd3elFSMlMyb2pCZ1VvVllhdz09 Call Link]
+::You can also dial in using your phone. 
+::+1 312 626 6799 US (Chicago)
+::+1 929 205 6099 US (New York)
+::+1 301 715 8592 US (Washington DC)
+::+1 253 215 8782 US (Tacoma)
+::+1 346 248 7799 US (Houston)
+::+1 669 900 6833 US (San Jose)
+::Meeting ID: 835 0523 7353
+::Passcode: 858088
+
+==Recordings from Past Calls==
+
+:- [https://www.youtube.com/watch?v=OsdB7twQlBI Feb 20, 2024]
+:- [https://www.youtube.com/watch?v=SUd8Csl5JHo Feb 07, 2024]
+:- [https://www.youtube.com/watch?v=AtDoWY2Ulcw Jan 16, 2024]
+:- [https://www.youtube.com/watch?v=lW128Nox_fY Jan 03, 2024]
+:- [https://www.youtube.com/watch?v=y23U_hnsQmI Dec 06, 2023]
+:- [https://www.youtube.com/watch?v=Z0K-f8UN7kE Nov 21, 2023]
+:- [https://www.youtube.com/watch?v=I6_BgNgTLhE Nov 01, 2023]
+:- [https://www.youtube.com/watch?v=VdkSMLj8IIY Nov 01, 2023]
+:- [https://www.youtube.com/watch?v=Najp09vYJHs Oct 04, 2023]
+:- [https://www.youtube.com/watch?v=imNhC-NFgak Sep 19, 2023]
+:- [https://www.youtube.com/watch?v=QygslZiJE3M Sep 06, 2023]
+:- [https://www.youtube.com/watch?v=WbNH8xMUXhs Aug 02, 2023]
+:- [https://www.youtube.com/watch?v=KeVJqbuSv_U July 5, 2023]
+:- [https://www.youtube.com/watch?v=6dlQRmMpJ0w June 20, 2023]
+:- [https://www.youtube.com/watch?v=fSsYGi7Sp6I June 7, 2023]
+:- [https://www.youtube.com/watch?v=xyPkM79RMFA May 3, 2023]
+:- [https://www.youtube.com/watch?v=UL1LNi0emZs April 5, 2023]
+:- [https://www.youtube.com/watch?v=4a71OKMZsUE March 1, 2023]
+:- [https://www.youtube.com/watch?v=iiJjy3fpSaA Feb 21, 2023]
+:- [https://www.youtube.com/watch?v=S-PxiGH5KBo Feb 1, 2023]
+:- [https://www.youtube.com/watch?v=5Q4E4AIvRaI Jan 4, 2023]
+:- [https://www.youtube.com/watch?v=ow6tYVOgp4Y Dec 20, 2022]
+:- [https://www.youtube.com/watch?v=CdMEqG5iVCQ December 7th, 2022]
+:- [https://transcripts.gotomeeting.com/#/s/abf05c265cac325aafa0fd6e34e3ec33e4d9b5406a428f085c2065e44f2260ce  Recording May 4,2022]
+:- [https://docs.google.com/document/d/1eCyPfBaqc4HJUHu9HFJAtP6orjGJw1882EGNdc_zLXM/edit 2022 Meeting Minutes]
+
+:- [https://www.youtube.com/watch?v=BdpvBSXCoyk November 2, 2022]
+:- [https://www.youtube.com/watch?v=Q2WXUnuuYCY Oct 5, 2022]
+:- [https://www.youtube.com/watch?v=osqnBxa8on0 Aug 3rd, 2022]
+:- [https://www.youtube.com/watch?v=AgPi83BvU1M July 6, 2022]
+:- [https://www.youtube.com/watch?v=0h0zw_RTL-k June 1st, 2022]
+:- [https://www.youtube.com/watch?v=1H2B3ownw58 May 4th, 2022]
+:- [https://www.youtube.com/watch?v=AEXsLsjIrwk September 21st, 2021]
+:- [https://www.youtube.com/watch?v=a_kSow_8zoE September 1st, 2021]
+:- [https://www.youtube.com/watch?v=lu1XruFnkeg August 17th, 2021]
+:- [https://www.youtube.com/watch?v=dCrhRZXQedQ August 4th, 2021]
+:- [https://www.youtube.com/watch?v=kdFjPt4h-yw July 7th, 2021]
+:- [https://www.youtube.com/watch?v=KLd3nNVjR1o June 2nd, 2021] 
+:- [https://www.youtube.com/watch?v=kwkMD0yorXw May 5th, 2021]
+:- [https://www.youtube.com/watch?v=rTpgvmgfRU0 April 20th, 2021]
+:- [https://www.youtube.com/watch?v=VDxb_fvRFGs April 7th, 2021]
+:- [https://www.youtube.com/watch?v=AvWudfXyJBc OCP Ready™ Program Call: March 16th, 2021]
+:- [https://www.youtube.com/watch?v=v8OCYPIujsU OCP Ready™ Program Call: February 16th, 2021]
+:- [https://www.youtube.com/watch?v=U4c_QrU2CQQ February 3rd, 2021]
+:- [https://www.youtube.com/watch?v=H-E13KKUjJU January 6th, 2020]
+:- [https://www.youtube.com/watch?v=hTL_dvm71_0 December 2nd, 2020]
+:- [https://www.youtube.com/watch?v=ZD8AlGiIllA November 4th, 2020]
+:- [https://www.youtube.com/watch?v=9NdNrBb8SOw October 7th, 2020]
+:- [https://www.youtube.com/watch?v=Lr91FSfAqcQ September 2nd, 2020]
+:- [https://www.youtube.com/watch?v=sPDD1i-Ng_k August 5th, 2020]
+:- [https://www.youtube.com/watch?v=N6SsY8FLRKE July 1st, 2020]
+:- [https://www.youtube.com/watch?v=e4O2Y3szz6o&feature=youtu.be June 3rd, 2020]
+:- [https://www.youtube.com/watch?v=sJrsFxkIn4s&feature=youtu.be November 6th, 2019]
+:- [https://www.youtube.com/watch?v=QzKwqY070i0&feature=youtu.be September 4th, 2019]
+:- [https://www.youtube.com/watch?v=w_Jgn4RwCV0&feature=youtu.be June 5th, 2019]
+:- [https://www.youtube.com/watch?v=ffIWfAC46ms&feature=youtu.be May 1st, 2019]
+:- [https://www.youtube.com/watch?v=2yWSFI8H_VY&feature=youtu.be April 3rd, 2019]
+:- [https://www.youtube.com/watch?v=cXTI9TI3PY4&feature=youtu.be February 27th, 2019]
+:- [https://www.youtube.com/watch?v=NNTWcXmdbcs&feature=youtu.be February 13th, 2019]
+:- [https://www.youtube.com/watch?v=njrIzhARfRA January 30th, 2019]
+:- [https://www.youtube.com/watch?v=dGAV0K-9pkc&feature=youtu.be MDC Working Session: January 29th, 2019]
+:- [https://www.youtube.com/watch?v=BokDM0duMc0&feature=youtu.be January 9th, 2019]
+:- [https://www.youtube.com/watch?v=7ucOwgSevqo&feature=youtu.be January 2nd, 2019]
+:- [https://www.youtube.com/watch?v=1eRbRNlS-bc&feature=youtu.be December 12th, 2018]
+:- [https://www.youtube.com/watch?v=xDGJtEZxzl4&feature=youtu.be December 5th, 2018]
+:- [https://www.youtube.com/watch?v=uMv2rJYa1R0&feature=youtu.be MDC Working Session: December 4th, 2018]
+:- [https://www.youtube.com/watch?v=9Ldhn5deaNk&feature=youtu.be November 14th, 2018]
+:- [https://www.youtube.com/watch?v=pl7nHeiRpug&feature=youtu.be November 7th, 2018]
+:- [https://www.youtube.com/watch?v=09tQcP5p86w&feature=youtu.be October 31st, 2018]
+:- [https://www.youtube.com/watch?v=47qYJO8szjQ&feature=youtu.be October 24th, 2018]
+:- [https://www.youtube.com/watch?v=icjaGUCc6-c&feature=youtu.be October 10th, 2018]
+:- [https://www.youtube.com/watch?v=fFADdke8wvw&feature=youtu.be September 26th, 2018]
+:- [https://www.youtube.com/watch?v=gyprBI01joM&feature=youtu.be September 12th, 2018]
+:- [https://www.youtube.com/watch?v=eDCmXqa3hOk&feature=youtu.be September 5th, 2018]
+:- [https://www.youtube.com/watch?v=DHC5o3HLXes&feature=youtu.be August 29th, 2018]
+:- [https://www.youtube.com/watch?v=aoLmhkawtmM&feature=youtu.be August 22nd, 2018]
+:- [https://www.youtube.com/watch?v=P2tLuW2qBOs&feature=youtu.be July 25th, 2018]
+:- [https://www.youtube.com/watch?v=5nyCgHUBy3E&feature=youtu.be July 11th, 2018]
+:- [https://www.youtube.com/watch?v=nfKU5bjTGTw&feature=youtu.be June 13th, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=ce71f4eac8d9e950448726bfe4081c88 June 6th, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=12e9b334cd3ddfb61c41a272fbd4c5f8 May 30th, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=13967a7635ac23d8bfa909f58e1814e0 May 2nd, 2018] 
+:- [http://files.opencompute.org/oc/public.php?service=files&t=2d9cf4884d08e134563a266bae47bd26 April 25th, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=079400e273833cf02dba49dfa878d4b0 April 11th, 2018]
+
+==Notes from Past Calls==
+:- [https://docs.google.com/document/d/13yupen4LNXIxrHpiq-8jarVIevAF4zZ8I8QXxih1-F8/edit?usp=sharing MDC Agenda and Meeting Notes]
