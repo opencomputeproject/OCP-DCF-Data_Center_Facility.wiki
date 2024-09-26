@@ -30,6 +30,9 @@
 :- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf Charter]
 :- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
+==OCP Marketplace==
+:- [https://www.opencompute.org/facilities-services Facilities Services]
+
 ==Get Involved==
 :- [https://ocp-all.groups.io/g/OCP-DCF DCF Mailing List]
 :- [https://www.opencompute.org/projects/data-center-facility/ OCP DCF Website]
@@ -46,6 +49,10 @@ United States: +1 (646) 749-3129
 Access Code: 490-785-413
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=OuK4Q5HVMzM Sep 18, 2024]
+:- [https://www.youtube.com/watch?v=ucABnaNs1tA Sep 17, 2024]
+:- [https://www.youtube.com/watch?v=Lme2UwYkeuw Aug 21, 2024]
+:- [https://www.youtube.com/watch?v=HxikVNPHXzw Aug 20, 2024]
 :- [https://www.youtube.com/watch?v=XgZYthr3XaE Aug 06, 2024]
 :- [https://www.youtube.com/watch?v=SyKVfi0mZCI Jul 23, 2024]
 :- [https://www.youtube.com/watch?v=Z3HdwO0DF0k Jul 17, 2024]
