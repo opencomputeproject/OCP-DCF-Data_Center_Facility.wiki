@@ -18,13 +18,14 @@
 :- [mailto:saket.karajgikar@ocproject.net Saket Karajgikar] (Meta)
 
 ==Sub-Projects==
-:- [https://www.opencompute.org/wiki/Data_Center_Facility/OCP_Ready OCP Ready Facility Recognition Program Wiki]
-:- [http://www.opencompute.org/wiki/Data_Center_Facility/MDC Modular Data Center Wiki]
-:- [https://www.opencompute.org/wiki/Data_Center_Facility/Operational_Technology_and_Security Operational Technology and Security (OTS) Wiki]
-:- [https://www.opencompute.org/wiki/Data_Center_Facility/ACF-Advanced_Cooling_Facility Advanced Cooling Facility Wiki]
-:- [https://www.opencompute.org/wiki/Data_Center_Facility/Heat_Reuse Heat Reuse Wiki]
-:- [https://www.opencompute.org/wiki/Data_Center_Facility/Sustainability DCF Sustainability Wiki]
-:- [https://www.opencompute.org/w/index.php?title=DCF-DC_Automation DC Automation Wiki]
+:- [https://www.opencompute.org/wiki/Data_Center_Facility/OCP_Ready OCP Ready Facility Recognition Program WIKI]
+:- [http://www.opencompute.org/wiki/Data_Center_Facility/MDC Modular Data Center WIKI]
+:- [https://www.opencompute.org/wiki/Data_Center_Facility/Operational_Technology_and_Security Operational Technology and Security (OTS) WIKI]
+:- [https://www.opencompute.org/wiki/Data_Center_Facility/ACF-Advanced_Cooling_Facility Advanced Cooling Facility WIKI]
+:- [https://www.opencompute.org/wiki/Data_Center_Facility/Heat_Reuse Heat Reuse WIKI]
+:- [https://www.opencompute.org/wiki/Data_Center_Facility/Sustainability DCF Sustainability WIKI]
+:- [https://www.opencompute.org/w/index.php?title=DCF-DC_Automation DC Automation WIKI]
+:- [https://www.opencompute.org/w/index.php?title=Data_Center_Facility/Technology_Cooling_System_Pipe_Distribution Technology Cooling System Pipe Distribution WIKI]
 
 ==Documents==
 :- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf Charter]
@@ -42,13 +43,31 @@
 
 This project meets on the third Wednesday of every month at 10:30am EST - 9:30am CST/3:30pm GMT (Please check the call calendar).
 :- [https://www.opencompute.org/projects/data-center-facility Call Calendar]
-:- [https://global.gotomeeting.com/join/490785413 Call Link]
 
-You can also dial in using your phone. 
-United States: +1 (646) 749-3129 
-Access Code: 490-785-413
+:- [https://opencompute-org.zoom.us/j/83920050260?pwd=aS8xT1lDWHE1Ny9yOEozVnp2TXR3QT09 https://opencompute-org.zoom.us/j/83920050260?pwd=aS8xT1lDWHE1Ny9yOEozVnp2TXR3QT09]
+:- Meeting ID: 839 2005 0260
+:- Passcode: 562201
+
+:- One tap mobile
+: +16469313860,,83920050260# US
+: +19292056099,,83920050260# US (New York)
+
+:- Dial by your location
+: +1 929 205 6099 US (New York)
+: +1 301 715 8592 US (Washington DC)
+: +1 312 626 6799 US (Chicago)
+: +1 253 215 8782 US (Tacoma)
+: +1 346 248 7799 US (Houston)
+: +1 669 900 6833 US (San Jose)
+: Find your local number: [https://opencompute-org.zoom.us/u/kcxv0Fahwk https://opencompute-org.zoom.us/u/kcxv0Fahwk]
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=TFzkwjxiIls Jan 07, 2025]
+:- [https://www.youtube.com/watch?v=-3IAMup40Sk Dec 18, 2024]
+:- [https://www.youtube.com/watch?v=kCiN05MIBKo Dec 10, 2024]
+:- [https://www.youtube.com/watch?v=MZRHBSAH-GA Nov 20, 2024]
+:- [https://www.youtube.com/watch?v=IVBVpyUXGiA Nov 12, 2024]
+:- [https://www.youtube.com/watch?v=NaaEDd2ASFo Oct 29, 2024]
 :- [https://www.youtube.com/watch?v=OuK4Q5HVMzM Sep 18, 2024]
 :- [https://www.youtube.com/watch?v=ucABnaNs1tA Sep 17, 2024]
 :- [https://www.youtube.com/watch?v=Lme2UwYkeuw Aug 21, 2024]
