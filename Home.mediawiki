@@ -1,5 +1,6 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/e37b6587a3c999dc8154c7002d11208693fd1a98.png" width="125" alt="Data Center Facility project logo" />
 
+[[File:OCP-datacenter-v1-17a3x.png|right]]
 ==Welcome==
 
 :Welcome to the OCP Data Center Facility Project.
@@ -67,6 +68,9 @@ This project meets on the third Wednesday of every month at 10:30am EST - 9:30am
 !2025!!2024!!2023!!2022!!2021!!2020-2017
 |-
 | style="width:15%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=HilugEM4sSw Apr 16, 2025]
+* [https://www.youtube.com/watch?v=K1TQ8yfKBnk Apr 15, 2025]
+* [https://www.youtube.com/watch?v=uInJQ6EtZS8 Apr 01, 2025]
 * [https://www.youtube.com/watch?v=rIt1JDqmE8o Mar 19, 2025]
 * [https://www.youtube.com/watch?v=0SJMldPt-yA Feb 19, 2025]
 * [https://www.youtube.com/watch?v=RFEwqzIDQlw Feb 04, 2025]
